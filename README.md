@@ -46,6 +46,9 @@ Procesador de audio DSP del sistema para Android TV:
 
 ## Historial de cambios (Changelog)
 
+### v1.0.2 (2026-12-28)
+- **LunaC-Mirror (1.0.2)**: Corregido bloqueo del SurfaceView de video cuando llegaba audio/NowPlaying antes o junto con el stream de video AirPlay; ahora el video siempre muestra imagen completa y mantiene la superficie activa.
+
 ### v1.0.1 (2026-12-28)
 - **LunaC-TV (1.0.1)**: El Centro de Actualizaciones ahora permite **instalar en 1 clic todas las apps de LunaC que falten** en dispositivos nuevos y refresca el cajón de apps automáticamente.
 - **LunaC-Mirror (1.0.1)**:
