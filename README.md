@@ -46,6 +46,13 @@ Procesador de audio DSP del sistema para Android TV:
 
 ## Historial de cambios (Changelog)
 
+### v1.0.1 (2026-12-28)
+- **LunaC-TV (1.0.1)**: El Centro de Actualizaciones ahora permite **instalar en 1 clic todas las apps de LunaC que falten** en dispositivos nuevos y refresca el cajón de apps automáticamente.
+- **LunaC-Mirror (1.0.1)**:
+  - Nombre AirPlay unificado a **LunaChris** (migrando nombres anteriores automáticamente).
+  - **Siempre disponible**: inicio automático al encender o actualizar el TV (startOnBoot = true), WifiLock + MulticastLock para evitar que mDNS duerma y re-anuncio automático al reconectar Wi-Fi.
+  - **Audio mejorado en video y música**: buffer AudioTrack ampliado (3x/4x sin cortes ni chasquidos), prioridad de hilo de audio (THREAD_PRIORITY_AUDIO), perfil CONTENT_TYPE_MUSIC/MOVIE y volumen limpio sin atenuación excesiva.
+
 ### v1.0.0 (2026-12-28)
 - **Rebranding unificado** de todo el ecosistema a **LunaC** (`LunaC-TV`, `LunaC-Debloat`, `LunaC-Blink`, `LunaC-Mirror`, `LunaC-DSP`), manteniendo compatibilidad de actualización directa.
 - **LunaC-TV (`v1.0.0`):**
